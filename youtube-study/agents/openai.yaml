@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Study"
+  short_description: "Study YouTube videos and channels with evidence"
+  default_prompt: "Use $youtube-study with my YouTube link to study scriptwriting and give me timestamped examples."

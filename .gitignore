@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+youtube-study-output/
+output/
+*.srt
+*.vtt
+*.mp4
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.part
